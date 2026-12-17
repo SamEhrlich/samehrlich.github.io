@@ -15,6 +15,7 @@ import teamworkOnlineLogo from './assets/job_listings/teamwork_online_logo.png';
 import saberpowersLogo from './assets/job_listings/saberpowers_favicon_dark.png';
 import fangraphsLogo from './assets/job_listings/fangraphs_logo.jpg';
 import nflLogo from './assets/job_listings/nfl_logo.png';
+import baseballAmericaLogo from './assets/job_listings/baseball_america_logo.png';
 import drivelineLogo from './assets/links/dl_logo.webp';
 import savantLogo from './assets/links/savant_logo.png';
 import fangraphsLinkLogo from './assets/job_listings/fangraphs_logo.jpg';
@@ -454,6 +455,27 @@ const App: React.FC = () => {
               </h3>
               <p className="resources-item-summary">
                 Twitter/X post that aggregates yearly NFL hiring updates.
+              </p>
+            </div>
+          </article>
+          <article className="resources-item-card">
+            <div className="resources-item-media">
+              <img src={baseballAmericaLogo} alt="Baseball America logo" loading="lazy" />
+            </div>
+            <div className="resources-item-content">
+              <h3>
+                <a
+                  className="resources-item-title-link"
+                  href="https://www.baseballamerica.com/stories/five-ways-to-get-a-career-in-baseball-operations/"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  5 Ways To Get A Career In Baseball Operations
+                </a>
+              </h3>
+              <p className="resources-item-author">Baseball America, via SportsCareers</p>
+              <p className="resources-item-summary">
+                The five front office career paths, and the skills each one asks for.
               </p>
             </div>
           </article>
