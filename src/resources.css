@@ -54,6 +54,13 @@
   font-weight: var(--font-weight-semibold);
 }
 
+.resources-updated {
+  animation: resources-enter 520ms var(--resources-ease-out) both;
+  margin: 8px 0 0;
+  color: var(--resources-text-muted);
+  font-size: 0.82rem;
+}
+
 /* ---------- sticky nav ---------- */
 
 .resources-nav {

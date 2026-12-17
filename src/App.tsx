@@ -140,6 +140,7 @@ const App: React.FC = () => {
 
       <header className="resources-hero">
         <h1 className="resources-title">Resources</h1>
+        <p className="resources-updated">Updated {__LAST_UPDATED__}</p>
       </header>
 
       <nav className="resources-nav">

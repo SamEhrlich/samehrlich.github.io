@@ -347,8 +347,22 @@ const AboutPage: React.FC = () => {
                 <span className="resume-org">{role.org}</span>
                 <span className="resume-dates">{role.dates}</span>
               </div>
-              <p className="resume-role">{role.title}</p>
-              <Bullets bullets={role.bullets} />
+              {role.positions.map((position) =>
+                position.dates ? (
+                  <div className="resume-degree" key={position.title}>
+                    <div className="resume-item-head">
+                      <span className="resume-role">{position.title}</span>
+                      <span className="resume-dates">{position.dates}</span>
+                    </div>
+                    <Bullets bullets={position.bullets} />
+                  </div>
+                ) : (
+                  <React.Fragment key={position.title}>
+                    <p className="resume-role">{position.title}</p>
+                    <Bullets bullets={position.bullets} />
+                  </React.Fragment>
+                ),
+              )}
             </div>
           ))}
 

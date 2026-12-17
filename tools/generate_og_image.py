@@ -21,7 +21,7 @@ MUTED = (166, 166, 173)
 FAINT = (109, 109, 117)
 
 NAME = "Sam Ehrlich"
-ROLE = "Baseball Operations Analyst — Driveline Baseball"
+ROLE = "Baseball Operations Technical Lead — Driveline Baseball"
 FOCUS = "MLB Analysis  ·  Computer Vision  ·  In-Gym Support"
 DOMAIN = "samehrlich.github.io"
 
@@ -56,7 +56,7 @@ card.paste(photo, (px, py), mask)
 
 x = px + SIZE + 72
 draw.text((x, 214), NAME, font=ImageFont.truetype(BOLD, 82), fill=TEXT)
-draw.text((x, 318), ROLE, font=ImageFont.truetype(REG, 30), fill=ACCENT)
+draw.text((x, 318), ROLE, font=ImageFont.truetype(REG, 27), fill=ACCENT)
 draw.text((x, 366), FOCUS, font=ImageFont.truetype(REG, 27), fill=MUTED)
 draw.text((x, 448), DOMAIN, font=ImageFont.truetype(REG, 24), fill=FAINT)
 
